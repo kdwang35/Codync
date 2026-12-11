@@ -31,3 +31,4 @@ jobs:
           node tools/commit-msg-test.mjs
           node tools/hooks/bash-guard-test.mjs
           node tools/hooks/edit-guard-test.mjs
+          python3 tools/security-scan-test.py
